@@ -1,0 +1,1210 @@
+Question 1
+Correct
+Amazon Elastic Compute Cloud (Amazon EC2) Spot instances are a best-fit for which of the following scenarios?
+
+To install cost-effective Amazon RDS database
+
+To run scheduled jobs (jobs that run at the same time every day)
+
+To run batch processes for critical workloads
+
+Your answer is correct
+To run any containerized workload with Amazon Elastic Container Service (Amazon ECS) that can be interrupted
+
+
+Domain
+Technology
+
+Question 2
+Correct
+Which of the following AWS entities lists all users in your account and the status of their various account aspects such as passwords, access keys, and MFA devices?
+
+AWS Trusted Advisor
+
+Amazon Inspector
+
+AWS Cost & Usage Report (AWS CUR)
+
+Your answer is correct
+Credentials Report
+Domain
+Security and Compliance
+
+Question 3
+Correct
+Which of the following is available across all AWS Support plans?
+
+Your answer is correct
+AWS Health Dashboard – Your account health
+
+Enhanced Technical Support with unlimited cases and unlimited contacts
+
+Third-Party Software Support
+
+Full set of AWS Trusted Advisor best practice checks
+
+
+Domain
+Billing and Pricing
+Question 4
+Correct
+As per the AWS Shared Responsibility Model, which of the following is a responsibility of AWS from a security and compliance point of view?
+
+Service and Communications Protection
+
+Your answer is correct
+Patching networking infrastructure
+
+Patching guest OS and applications
+
+Identity and Access Management
+
+
+
+Domain
+Security and Compliance
+
+Question 5
+Incorrect
+A multi-national organization has a separate virtual private cloud (VPC) for each of its business units on the AWS Cloud. The organization also wants to connect its on-premises data center with the different virtual private clouds (VPC) for better organization-wide collaboration. Which AWS services can be combined to build the MOST efficient solution for this use-case? (Select two)
+
+Correct selection
+AWS Direct Connect
+
+Your selection is correct
+AWS Transit Gateway
+
+AWS Storage Gateway
+
+Your selection is incorrect
+Internet Gateway
+
+VPC peering connection
+
+
+Domain
+Cloud Concepts
+Question 6
+Correct
+Which of the following entities can be used to connect to an Amazon Elastic Compute Cloud (Amazon EC2) server from a Mac OS, Windows or Linux based computer via a browser-based client?
+
+SSH
+
+Putty
+
+Your answer is correct
+Amazon EC2 Instance Connect
+
+AWS Direct Connect
+
+
+Domain
+Cloud Concepts
+Question 7
+Correct
+Which of the following can you use to run a bootstrap script while launching an Amazon Elastic Compute Cloud (Amazon EC2) instance?
+
+Amazon EC2 instance configuration data
+
+Amazon EC2 instance metadata
+
+Amazon EC2 instance AMI data
+
+Your answer is correct
+Amazon EC2 instance user data
+
+
+Domain
+Technology
+Question 8
+Correct
+The DevOps team at an IT company wants to centrally manage its servers on AWS Cloud as well as on-premise data center so that it can collect software inventory, run commands, configure and patch servers at scale. As a Cloud Practitioner, which AWS service would you recommend for this use-case?
+
+Your answer is correct
+AWS Systems Manager
+
+AWS CloudFormation
+
+AWS Service Catalog
+
+AWS Config
+
+Domain
+Technology
+Question 9
+Correct
+Which of the following types are free under the Amazon Simple Storage Service (Amazon S3) pricing model? (Select two)
+
+Data storage fee for objects stored in S3 Glacier
+
+Data transferred out to an Amazon Elastic Compute Cloud (Amazon EC2) instance in any AWS Region
+
+Your selection is correct
+Data transferred out to an Amazon Elastic Compute Cloud (Amazon EC2) instance, when the instance is in the same AWS Region as the S3 bucket
+
+Your selection is correct
+Data transferred in from the internet
+
+Data storage fee for objects stored in S3 Standard
+
+Overall explanation
+Correct options:
+
+Data transferred in from the internet
+
+Data transferred out to an Amazon Elastic Compute Cloud (Amazon EC2) instance, when the instance is in the same AWS Region as the S3 bucket
+
+There are four cost components to consider for S3 pricing – storage pricing; request and data retrieval pricing; data transfer and transfer acceleration pricing; and data management features pricing. Under "Data Transfer", You pay for all bandwidth into and out of Amazon S3, except for the following: (1) Data transferred in from the internet, (2) Data transferred out to an Amazon Elastic Compute Cloud (Amazon EC2) instance, when the instance is in the same AWS Region as the S3 bucket, (3) Data transferred out to Amazon CloudFront (CloudFront).
+
+Incorrect options:
+
+Data transferred out to an Amazon Elastic Compute Cloud (Amazon EC2) instance in any AWS Region - This is incorrect. Data transfer charges apply when the instance is not in the same AWS Region as the S3 bucket.
+
+Data storage fee for objects stored in S3 Standard - S3 Standard charges a storage fee for objects.
+
+Data storage fee for objects stored in S3 Glacier - S3 Glacier charges a storage fee for objects.
+
+Reference:
+
+https://aws.amazon.com/s3/pricing/
+
+Domain
+Billing and Pricing
+Question 10
+Correct
+Which of the following entities should be used for an Amazon Elastic Compute Cloud (Amazon EC2) Instance to access a DynamoDB table?
+
+Amazon Cognito
+
+AWS Key Management Service (KMS)
+
+AWS IAM user access keys
+
+Your answer is correct
+IAM role
+
+Overall explanation
+Correct option:
+
+IAM role
+
+An IAM Role is an IAM identity that you can create in your account that has specific permissions. An IAM role is similar to an IAM user in that it is an AWS identity with permissions policies that determine what the identity can and cannot do in AWS. When you assume a role, it provides you with temporary security credentials for your role session.
+
+Incorrect options:
+
+AWS IAM user access keys - Access keys are long-term credentials for an IAM user or the AWS account root user. You can use access keys to sign programmatic requests to the AWS CLI or AWS API (directly or using the AWS SDK). Access keys consist of two parts: an access key ID and a secret access key. As a user name and password, you must use both the access key ID and secret access key together to authenticate your requests. As a best practice, AWS suggests the use of temporary security credentials (IAM roles) instead of access keys.
+
+Amazon Cognito - Amazon Cognito lets you add user sign-up, sign-in, and access control to your web and mobile apps quickly and easily. Amazon Cognito scales to millions of users and supports sign-in with social identity providers, such as Facebook, Google, and Amazon, and enterprise identity providers via SAML 2.0. Amazon Cognito cannot be used to facilitate an Amazon EC2 Instance to access a DynamoDB table.
+
+AWS Key Management Service (KMS) - AWS Key Management Service (KMS) makes it easy for you to create and manage cryptographic keys and control their use across a wide range of AWS services and in your applications. AWS KMS is a secure and resilient service that uses hardware security modules that have been validated under FIPS 140-2, or are in the process of being validated, to protect your keys. AWS KMS cannot be used to facilitate an Amazon EC2 Instance to access a DynamoDB table.
+
+Reference:
+
+https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/authentication-and-access-control.html
+
+Domain
+Security and Compliance
+Question 11
+Correct
+The DevOps team at a Big Data consultancy has set up Amazon Elastic Compute Cloud (Amazon EC2) instances across two AWS Regions for its flagship application. Which of the following characterizes this application architecture?
+
+Deploying the application across two AWS Regions improves agility
+
+Your answer is correct
+Deploying the application across two AWS Regions improves availability
+
+Deploying the application across two AWS Regions improves scalability
+
+Deploying the application across two AWS Regions improves security
+
+Overall explanation
+Correct option:
+
+Deploying the application across two AWS Regions improves availability
+
+Highly available systems are those that can withstand some measure of degradation while remaining available. Each AWS Region is fully isolated and comprised of multiple Availability Zones (AZ), which are fully isolated partitions of AWS infrastructure. To better isolate any issues and achieve high availability, you can partition applications across multiple Availability Zones (AZ) in the same AWS Region or even across multiple AWS Regions.
+
+Key Benefits of AWS Global Infrastructure:  via - https://aws.amazon.com/about-aws/global-infrastructure/
+
+Incorrect options:
+
+Deploying the application across two AWS Regions improves agility - Agility refers to the ability of the cloud to give you easy access to a broad range of technologies so that you can innovate faster and build nearly anything that you can imagine. You can quickly spin up resources as you need them – from infrastructure services, such as compute, storage, and databases, to Internet of Things, machine learning, data lakes and analytics, and much more. Deploying the application across two AWS Regions does not improve agility.
+
+Deploying the application across two AWS Regions improves security - The application security is dependent on multiple factors such as data encryption, IAM policies, IAM roles, virtual private cloud (VPC) security configurations, security groups, network access control lists (network ACL), etc. Deploying the application across two AWS Regions directly impacts availability. So this option is not the best fit for the given use-case.
+
+Deploying the application across two AWS Regions improves scalability - For the given use-case, you can improve the scalability of the application by using an Application Load Balancer with an Auto Scaling group. Deploying the application across two AWS Regions directly impacts availability. So this option is not the best fit for the given use-case.
+
+Reference:
+
+https://aws.amazon.com/about-aws/global-infrastructure/
+
+Domain
+Cloud Concepts
+Question 12
+Incorrect
+Which of the following is correct regarding the Amazon Relational Database Service (Amazon RDS) service?
+
+You can use read replicas for disaster recovery only and multi-AZ deployment for improved read performance only
+
+You can use both read replicas and multi-AZ deployment having single standby for improved read performance
+
+Your answer is incorrect
+You can use read replicas for improved read performance only and multi-AZ deployment for disaster recovery only
+
+Correct answer
+You can use both read replicas and multi-AZ deployment for disaster recovery
+
+Domain
+Technology
+
+Question 13
+Correct
+Which of the following AWS authentication mechanisms supports an AWS Multi-Factor Authentication (AWS MFA) device that you can plug into a USB port on your computer?
+
+Virtual Multi-Factor Authentication (AWS MFA) device
+
+SMS text message-based Multi-Factor Authentication (AWS MFA)
+
+Your answer is correct
+U2F security key
+
+Hardware Multi-Factor Authentication (AWS MFA) device
+
+Domain
+Security and Compliance
+
+Question 14
+Incorrect
+The QA team at a company wants a tool/service that can provide access to different mobile devices with variations in firmware and Operating System versions.
+
+Which AWS service can address this use case?
+
+Correct answer
+AWS Device Farm
+
+Your answer is incorrect
+AWS Mobile Farm
+
+AWS Elastic Beanstalk
+
+AWS CodePipeline
+
+
+Domain
+Technology
+Question 15
+Correct
+An e-commerce company has migrated its IT infrastructure from the on-premises data center to AWS Cloud. Which of the following costs is the company responsible for?
+
+Costs for hardware infrastructure on AWS Cloud
+
+Your answer is correct
+Application software license costs
+
+AWS Data Center physical security costs
+
+Costs for powering servers on AWS Cloud
+
+
+Domain
+Cloud Concepts
+Question 16
+Incorrect
+AWS Marketplace facilitates which of the following use-cases? (Select two)
+
+Your selection is correct
+AWS customer can buy software that has been bundled into customized Amazon Machine Image (AMIs) by the AWS Marketplace sellers
+
+Buy Amazon EC2 Standard Reserved Instances (RI)
+
+Your selection is incorrect
+Purchase compliance documents from third-party vendors
+
+Correct selection
+Sell Software as a Service (SaaS) solutions to AWS customers
+
+Raise request for purchasing AWS Direct Connect connection
+
+
+
+Domain
+Billing and Pricing
+Question 17
+Correct
+Which of the following is the MOST cost-effective Amazon Elastic Compute Cloud (Amazon EC2) instance purchasing option for short-term, spiky and critical workloads on AWS Cloud?
+
+Reserved Instance (RI)
+
+Dedicated Host
+
+Spot Instance
+
+Your answer is correct
+On-Demand Instance
+
+
+
+Domain
+Billing and Pricing
+Question 18
+Incorrect
+Which of the following AWS Support plans provide programmatic access to AWS Support Center features to create, manage and close your support cases? (Select two)
+
+AWS Basic Support
+
+Correct selection
+AWS Business Support
+
+Correct selection
+AWS Enterprise Support
+
+AWS Corporate Support
+
+Your selection is incorrect
+AWS Developer Support
+
+
+
+Domain
+Billing and Pricing
+Question 19
+Incorrect
+Which of the following AWS storage services can be directly used with on-premises systems?
+
+Amazon EC2 Instance Store
+
+Your answer is incorrect
+Amazon Elastic Block Store (Amazon EBS)
+
+Correct answer
+Amazon Elastic File System (Amazon EFS)
+
+Amazon Simple Storage Service (Amazon S3)
+
+
+
+Domain
+Cloud Concepts
+Question 20
+Correct
+Which AWS service would you use to create a logically isolated section of the AWS Cloud where you can launch AWS resources in your virtual network?
+
+Virtual Private Network (VPN)
+
+Subnet
+
+Network Access Control List (Network ACL)
+
+Your answer is correct
+Virtual private Cloud (VPC)
+
+
+
+Domain
+Technology
+Question 21
+Correct
+Which of the following describes an Availability Zone (AZ) in the AWS Cloud?
+
+One or more server racks in the same location
+
+Your answer is correct
+One or more data centers in the same location
+
+One or more data centers in multiple locations
+
+One or more server racks in multiple locations
+
+
+
+Domain
+Security and Compliance
+Question 22
+Correct
+AWS Organizations provides which of the following benefits? (Select two)
+
+Check vulnerabilities on Amazon EC2 instances across the member AWS accounts
+
+Deploy patches on Amazon EC2 instances across the member AWS accounts
+
+Your selection is correct
+Volume discounts for Amazon EC2 and Amazon S3 aggregated across the member AWS accounts
+
+Provision Amazon EC2 Spot instances across the member AWS accounts
+
+Your selection is correct
+Share the reserved Amazon EC2 instances amongst the member AWS accounts
+
+
+
+Domain
+Billing and Pricing
+Question 23
+Correct
+A social media analytics company wants to migrate to a serverless stack on AWS. Which of the following scenarios can be handled by AWS Lambda? (Select two)
+
+You can install Container Services on AWS Lambda
+
+Your selection is correct
+AWS Lambda can be used for preprocessing of data before it is stored in Amazon S3 buckets
+
+You can install low latency databases on AWS Lambda
+
+AWS Lambda can be used to store sensitive environment variables
+
+Your selection is correct
+AWS Lambda can be used to execute code in response to events such as updates to DynamoDB tables
+
+
+
+Domain
+Technology
+Question 24
+Correct
+According to the AWS Shared Responsibility Model, which of the following are responsibilities of the customer for AWS Identity and Access Management (AWS IAM)? (Select two)
+
+Configuration and vulnerability analysis for the underlying software infrastructure
+
+Compliance validation for the underlying software infrastructure
+
+Your selection is correct
+Enable multi-factor authentication (MFA) on all accounts
+
+Your selection is correct
+Analyze user access patterns and review AWS Identity and Access Management (AWS IAM) permissions
+
+Manage global network security infrastructure
+
+
+
+Domain
+Security and Compliance
+Question 25
+Incorrect
+Which of the following Amazon Simple Storage Service (Amazon S3) storage classes has NO constraint of a minimum storage duration charge for objects?
+
+Amazon S3 Standard-Infrequent Access (S3 Standard-IA)
+
+Your answer is incorrect
+Amazon S3 Glacier Flexible Retrieval
+
+Amazon S3 One Zone-Infrequent Access (S3 One Zone-IA)
+
+Correct answer
+Amazon S3 Standard
+
+
+Domain
+Technology
+Question 26
+Incorrect
+Which AWS services can be used together to send alerts whenever the AWS account root user signs in? (Select two)
+
+AWS Step Functions
+
+Your selection is incorrect
+AWS Lambda
+
+Amazon Simple Queue Service (Amazon SQS)
+
+Your selection is correct
+Amazon Simple Notification Service (Amazon SNS)
+
+Correct selection
+Amazon CloudWatch
+
+
+Domain
+Security and Compliance
+Question 27
+Incorrect
+Which pillar of AWS Well-Architected Framework is responsible for making sure that you select the right resource types and sizes based on your workload requirements?
+
+Your answer is incorrect
+Cost Optimization
+
+Reliability
+
+Correct answer
+Performance Efficiency
+
+Operational Excellence
+
+
+
+Domain
+Cloud Concepts
+Question 28
+Correct
+Which of the following statements are true regarding Amazon Simple Storage Service (Amazon S3) (Select two)?
+
+Your selection is correct
+Amazon Simple Storage Service (Amazon S3) stores data in a flat non-hierarchical structure
+
+You can install databases on Amazon Simple Storage Service (Amazon S3)
+
+Your selection is correct
+Amazon Simple Storage Service (Amazon S3) is a key value based object storage service
+
+Amazon Simple Storage Service (Amazon S3) is a fully managed, elastic file system storage service used as database backup
+
+Amazon Simple Storage Service (Amazon S3) is a block storage service designed for a broad range of workloads
+
+
+
+Domain
+Technology
+Question 29
+Correct
+Which AWS service would you choose for a data processing project that needs a schemaless database?
+
+Your answer is correct
+Amazon DynamoDB
+
+Amazon Aurora
+
+Amazon Relational Database Service (Amazon RDS)
+
+Amazon RedShift
+
+
+
+Domain
+Technology
+Question 30
+Correct
+Which Amazon Route 53 routing policy would you use to route traffic to a single resource such as a web server for your website?
+
+Weighted routing
+
+Your answer is correct
+Simple routing
+
+Failover routing
+
+Latency-based routing
+
+
+
+Domain
+Technology
+Question 31
+Correct
+Which AWS service will you use to provision the same AWS infrastructure across multiple AWS accounts and regions?
+
+AWS Systems Manager
+
+Your answer is correct
+AWS CloudFormation
+
+AWS Config
+
+AWS CodeDeploy
+
+
+
+Domain
+Technology
+Question 32
+Correct
+Which AWS service can be used to host a static website with the LEAST effort?
+
+Amazon Elastic File System (Amazon EFS)
+
+AWS Storage Gateway
+
+Amazon S3 Glacier
+
+Your answer is correct
+Amazon Simple Storage Service (Amazon S3)
+
+
+
+Domain
+Technology
+Question 33
+Incorrect
+Which AWS service can be used to set up billing alarms to monitor estimated charges on your AWS account?
+
+Your answer is incorrect
+AWS Cost Explorer
+
+AWS CloudTrail
+
+AWS Organizations
+
+Correct answer
+Amazon CloudWatch
+
+
+Domain
+Billing and Pricing
+Question 34
+Correct
+A financial services company wants to migrate from its on-premises data center to AWS Cloud. As a Cloud Practitioner, which AWS service would you recommend so that the company can compare the cost of running their IT infrastructure on-premises vs AWS Cloud?
+
+AWS Cost Explorer
+
+AWS Budgets
+
+Your answer is correct
+AWS Pricing Calculator
+
+AWS Trusted Advisor
+
+
+
+Domain
+Billing and Pricing
+Question 35
+Correct
+An organization maintains a separate Virtual Private Cloud (VPC) for each of its business units. Two units need to privately share data. Which is the most optimal way of privately sharing data between the two VPCs?
+
+VPC Endpoint
+
+AWS Direct Connect
+
+Your answer is correct
+VPC peering connection
+
+AWS Site-to-Site VPN
+
+
+
+Domain
+Cloud Concepts
+Question 36
+Incorrect
+Which AWS entity enables you to privately connect your Amazon Virtual Private Cloud (Amazon VPC) to an Amazon Simple Queue Service (Amazon SQS) queue?
+
+Your answer is incorrect
+VPC Gateway Endpoint
+
+AWS Direct Connect
+
+Internet Gateway
+
+Correct answer
+VPC Interface Endpoint
+
+
+Domain
+Security and Compliance
+Question 37
+Correct
+Reserved Instance (RI) pricing is available for which of the following AWS services? (Select two)
+
+Amazon CloudFront
+
+AWS Identity and Access Management (AWS IAM)
+
+Your selection is correct
+Amazon Relational Database Service (Amazon RDS)
+
+Amazon Simple Storage Service (Amazon S3)
+
+Your selection is correct
+Amazon Elastic Compute Cloud (Amazon EC2)
+
+
+
+Domain
+Billing and Pricing
+Question 38
+Correct
+Which of the following entities are part of an Amazon Virtual Private Cloud (Amazon VPC) in the AWS Cloud? (Select two)
+
+Your selection is correct
+Internet Gateway
+
+AWS Storage Gateway
+
+Your selection is correct
+Subnet
+
+Object
+
+API Gateway
+
+
+
+Domain
+Cloud Concepts
+Question 39
+Correct
+Which of the following is the best practice for application architecture on AWS Cloud?
+
+Your answer is correct
+Build loosely coupled components
+
+Build monolithic applications
+
+Use synchronous communication between components
+
+Build tightly coupled components
+
+
+Domain
+Cloud Concepts
+Question 40
+Correct
+Which of the following is a container service of AWS?
+
+Amazon Simple Notification Service (Amazon SNS)
+
+Amazon SageMaker
+
+AWS Elastic Beanstalk
+
+Your answer is correct
+AWS Fargate
+
+
+
+Domain
+Technology
+Question 41
+Correct
+Which of the following is best-suited for load-balancing HTTP and HTTPS traffic?
+
+Network Load Balancer
+
+AWS Auto Scaling
+
+System Load Balancer
+
+Your answer is correct
+Application Load Balancer
+
+
+
+Domain
+Technology
+Question 42
+Correct
+A firm wants to maintain the same data on Amazon Simple Storage Service (Amazon S3) between its production account and multiple test accounts. Which technique should you choose to copy data into multiple test accounts while retaining object metadata?
+
+Your answer is correct
+Amazon S3 Replication
+
+Amazon S3 Storage Classes
+
+Amazon S3 Bucket Policy
+
+Amazon S3 Transfer Acceleration (Amazon S3TA)
+
+
+Domain
+Technology
+Question 43
+Correct
+Which of the following is a perspective of the AWS Cloud Adoption Framework (AWS CAF)?
+
+Process
+
+Product
+
+Your answer is correct
+Business
+
+Architecture
+
+
+Domain
+Cloud Concepts
+Question 44
+Correct
+AWS Shield Advanced provides expanded DDoS attack protection for web applications running on which of the following resources? (Select two)
+
+Your selection is correct
+Amazon Elastic Compute Cloud (Amazon EC2)
+
+AWS Elastic Beanstalk
+
+AWS Identity and Access Management (AWS IAM)
+
+Your selection is correct
+Amazon CloudFront
+
+Amazon Simple Storage Service (Amazon S3)
+
+
+
+Domain
+Security and Compliance
+Question 45
+Correct
+A social media company wants to have the MOST cost-optimal strategy for deploying Amazon Elastic Compute Cloud (Amazon EC2) instances. As a Cloud Practitioner, which of the following options would you recommend? (Select two)
+
+Your selection is correct
+Use Spot Instances for ad-hoc jobs that can be interrupted
+
+Use On-Demand Instances to run applications with a predictable usage over the next one year
+
+Your selection is correct
+Use Reserved Instances (RI) to run applications with a predictable usage over the next one year
+
+Use Reserved Instances (RI) for ad-hoc jobs that can be interrupted
+
+Use On-Demand Instances for ad-hoc jobs that can be interrupted
+
+
+Domain
+Billing and Pricing
+Question 46
+Correct
+Which AWS service will help you deploy application code automatically to an Amazon Elastic Compute Cloud (Amazon EC2) instance?
+
+AWS Elastic Beanstalk
+
+AWS CloudFormation
+
+Your answer is correct
+AWS CodeDeploy
+
+AWS CodeBuild
+
+
+
+Domain
+Technology
+Question 47
+Incorrect
+An e-commerce company would like to receive alerts when the Amazon EC2 Reserved Instances (RI) utilization drops below a certain threshold. Which AWS service can be used to address this use-case?
+
+Correct answer
+AWS Budgets
+
+AWS Systems Manager
+
+AWS Cost Explorer
+
+Your answer is incorrect
+AWS Trusted Advisor
+
+
+Domain
+Billing and Pricing
+Question 48
+Incorrect
+Bob and Susan each have an AWS account in AWS Organizations. Susan has five Reserved Instances (RIs) of the same type and Bob has none. During one particular hour, Susan uses three instances and Bob uses six for a total of nine instances on the organization's consolidated bill.
+
+Which of the following statements are correct about consolidated billing in AWS Organizations? (Select two)
+
+Your selection is incorrect
+Bob receives the cost-benefit from Susan's Reserved Instance (RI) only if he launches his instances in the same AWS Region where Susan purchased her Reserved Instances (RI)
+
+Bob does not receive any cost-benefit since he hasn't purchased any Reserved Instance (RI). If his account has even one RI, then the cost-benefit from Susan's account is also added to his account
+
+Your selection is correct
+AWS bills five instances as Reserved Instances, and the remaining four instances as regular instances
+
+AWS bills three instances as Reserved Instances (RI), and the remaining six instances as regular instances
+
+Correct selection
+Bob receives the cost-benefit from Susan's Reserved Instances (RI) only if he launches his instances in the same Availability Zone (AZ) where Susan purchased her Reserved Instances
+
+
+Domain
+Billing and Pricing
+Question 49
+Correct
+How is Amazon EC2 different from traditional hosting systems? (Select two)
+
+Amazon EC2 caters more towards groups of users with similar system requirements so that the server resources are shared across multiple users and the cost is reduced
+
+Your selection is correct
+Amazon EC2 can scale with changing computing requirements
+
+With Amazon EC2, users risk overbuying resources
+
+Your selection is correct
+With Amazon EC2, developers can launch and terminate the instances anytime they need to
+
+Amazon EC2 provides a pre-configured instance for a fixed monthly cost
+
+
+Domain
+Technology
+Question 50
+Correct
+A digital media company wants to convert English language subtitles into Spanish language subtitles. As a Cloud Practitioner, which AWS service would you recommend for this use-case?
+
+Your answer is correct
+Amazon Translate
+
+Amazon Transcribe
+
+Amazon Polly
+
+Amazon Rekognition
+
+Domain
+Technology
+Question 51
+Correct
+Which benefit of Cloud Computing allows AWS to offer lower pay-as-you-go prices as usage from hundreds of thousands of customers is aggregated in the cloud?
+
+Go global in minutes
+
+Your answer is correct
+Massive economies of scale
+
+Increased speed and agility
+
+Trade capital expense for variable expense
+
+
+
+Domain
+Cloud Concepts
+Question 52
+Correct
+Which AWS service can help you analyze your infrastructure to identify unattached or underutilized Amazon EBS Elastic Volumes?
+
+AWS Config
+
+Your answer is correct
+AWS Trusted Advisor
+
+Amazon Inspector
+
+Amazon CloudWatch
+
+
+
+Domain
+Billing and Pricing
+Question 53
+Incorrect
+Which of the following are benefits of the AWS Web Application Firewall (AWS WAF)? (Select two)
+
+Your selection is incorrect
+AWS Web Application Firewall (AWS WAF) offers protection against all known infrastructure (Layer 3 and 4) attacks
+
+AWS Web Application Firewall (AWS WAF) lets you monitor the HTTP and HTTPS requests that are forwarded to Amazon Route 53
+
+Correct selection
+AWS Web Application Firewall (AWS WAF) can block all requests except the ones that you allow
+
+Your selection is correct
+AWS Web Application Firewall (AWS WAF) can check for the presence of SQL code that is likely to be malicious (known as SQL injection)
+
+AWS Web Application Firewall (AWS WAF) offers dedicated support from the DDoS Response Team (DRT) and advanced reporting
+
+
+
+Domain
+Security and Compliance
+Question 54
+Incorrect
+AWS Trusted Advisor can provide alerts on which of the following common security misconfigurations? (Select two)?
+
+Your selection is correct
+When you allow public access to Amazon S3 buckets
+
+Your selection is incorrect
+When you share IAM user credentials with others
+
+When you don't tag objects in Amazon S3 buckets
+
+When you don't enable data encryption on Amazon S3 Glacier
+
+Correct selection
+When you don't turn on user activity logging (AWS CloudTrail)
+
+Domain
+Security and Compliance
+Question 55
+Incorrect
+A financial services company wants to ensure that all customer data uploaded on its data lake on Amazon Simple Storage Service (Amazon S3) always stays private. Which of the following is the MOST efficient solution to address this compliance requirement?
+
+Correct answer
+Use Amazon S3 Block Public Access to ensure that all Amazon S3 resources stay private
+
+Trigger a lambda function every time an object is uploaded on Amazon S3. The lambda function should change the object settings to make sure it stays private
+
+Use Amazon CloudWatch to ensure that all Amazon S3 resources stay private
+
+Your answer is incorrect
+Set up a high-level advisory committee to review the privacy settings of each object uploaded into Amazon S3
+
+Domain
+Security and Compliance
+Question 56
+Correct
+Which of the following AWS services offers Lifecycle configuration for cost-optimal storage?
+
+Amazon Elastic Block Store (Amazon EBS)
+
+Your answer is correct
+Amazon Simple Storage Service (Amazon S3)
+
+Amazon EC2 Instance Store
+
+AWS Storage Gateway
+
+
+
+Domain
+Technology
+Question 57
+Correct
+An e-commerce company wants to review the Payment Card Industry (PCI) reports on AWS Cloud. Which AWS resource can be used to address this use-case?
+
+AWS Cost & Usage Report (AWS CUR)
+
+Your answer is correct
+AWS Artifact
+
+AWS Secrets Manager
+
+AWS Trusted Advisor
+
+
+Domain
+Security and Compliance
+Question 58
+Correct
+Which of the following AWS services can be used to forecast your AWS account usage and costs?
+
+AWS Budgets
+
+AWS Cost & Usage Report (AWS CUR)
+
+AWS Pricing Calculator
+
+Your answer is correct
+AWS Cost Explorer
+
+
+Domain
+Billing and Pricing
+Question 59
+Correct
+Which entity ensures that your application on Amazon Elastic Compute Cloud (Amazon EC2) always has the right amount of capacity to handle the current traffic demand?
+
+Your answer is correct
+Amazon EC2 Auto Scaling
+
+Application Load Balancer
+
+Multi-AZ deployment
+
+Network Load Balancer
+
+
+
+Domain
+Cloud Concepts
+Question 60
+Incorrect
+Which of the following statements are CORRECT regarding AWS Global Accelerator? (Select two)
+
+AWS Global Accelerator can be used to host static websites
+
+AWS Global Accelerator cannot be configured with an Elastic Load Balancer (ELB)
+
+Correct selection
+AWS Global Accelerator is a good fit for non-HTTP use cases
+
+Your selection is correct
+AWS Global Accelerator provides static IP addresses that act as a fixed entry point to your applications
+
+Your selection is incorrect
+AWS Global Accelerator uses the AWS global network and its edge locations. But the edge locations used by Global Accelerator are different from Amazon CloudFront edge locations
+
+
+
+Domain
+Technology
+Question 61
+Incorrect
+Which of the following Amazon Simple Storage Service (Amazon S3) storage classes do not charge any data retrieval fee? (Select two)
+
+Amazon S3 Standard-Infrequent Access (S3 Standard-IA)
+
+Your selection is incorrect
+Amazon S3 One Zone-Infrequent Access (S3 One Zone-IA)
+
+Your selection is incorrect
+Amazon S3 Glacier Flexible Retrieval
+
+Correct selection
+Amazon S3 Standard
+
+Correct selection
+Amazon S3 Intelligent-Tiering
+
+Domain
+Technology
+Question 62
+Correct
+A cargo shipping company runs its server fleet on Amazon Elastic Compute Cloud (Amazon EC2) instances. Some of these instances host the CRM (Customer Relationship Management) applications that need to be accessible 24*7. These applications are not mission-critical. In case of a disaster, these applications can be managed on a lesser number of instances for some time.
+
+Which disaster recovery strategy is well-suited as well as cost-effective for this requirement?
+
+Backup & Restore strategy
+
+Your answer is correct
+Warm Standby strategy
+
+Multi-site active-active strategy
+
+Pilot Light strategy
+
+
+
+Domain
+Cloud Concepts
+Question 63
+Correct
+Which of the following are recommended security best practices for the AWS account root user? (Select two)
+
+Share AWS account root user access keys with other administrators
+
+Keep your AWS account root user access keys in an encrypted file on Amazon S3
+
+Disable multi-factor authentication (MFA) for the AWS account root user as it can lock the entire AWS account if the multi-factor authentication (MFA) device is lost
+
+Your selection is correct
+Set up an IAM user with administrator permissions and do not use AWS account root user for administrative tasks
+
+Your selection is correct
+Enable multi-factor authentication (MFA) for the AWS account root user
+
+Domain
+Security and Compliance
+Question 64
+Correct
+Which of the following are the serverless computing services offered by AWS ? (Select two)
+
+Amazon Elastic Compute Cloud (Amazon EC2)
+
+AWS Elastic Beanstalk
+
+Your selection is correct
+AWS Fargate
+
+Amazon Lightsail
+
+Your selection is correct
+AWS Lambda
+
+Domain
+Cloud Concepts
+Question 65
+Correct
+A media company uploads its media (audio and video) files to a centralized Amazon Simple Storage Service (Amazon S3) bucket from geographically dispersed locations. Which of the following solutions can the company use to optimize transfer speeds?
+
+AWS Global Accelerator
+
+AWS Direct Connect
+
+Amazon CloudFront
+
+Your answer is correct
+Amazon S3 Transfer Acceleration (S3TA)
+
+Domain
+Technology
